@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232116-518B-FinitenessOfUnitaryPerfectNumbers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "baa0d85c77974d37db71d5ef68dce72f49b0dff7cfe3d0ae0976d05ade1a3de1",
+      "source": {
+        "revision": "78d66c0a0e4e2f9ccbb16664b155e227875fee9a",
+        "path": "README.md",
+        "sha256": "cda0b05054fa3925c167af941acd1e9017c8ca332b00ce4294d9e1888ec38195",
+        "authors": [
+          "M. V. Subbarao"
+        ],
+        "locator": "Subbarao’s 1970 article, question in the title on page 389. Guy’s third edition, Section B3, page 84, opening paragraph. Erdős Problems 1052, main question.",
+        "prior_credit": "Subbarao posed the infinitude question in the title of his 1970 article. Guy attributes the finiteness conjecture to Subbarao and identifies Subbarao, Leonard Carlitz and Paul Erdős as prize offerers. Subbarao and Warren proved that all unitary perfect numbers are even. Wall established the fifth example."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the set of positive unitary perfect numbers finite? The five known examples are $6$, $60$, $90$, $87360$, and $146361946186458562560000$. Establishing these examples leaves the total number undetermined.",
+          "title": "Are there only finitely many unitary perfect numbers?",
+          "value": "This statement fixes the exact coprimality condition on the divisors and asks about the entire set of positive unitary perfect numbers."
+        },
+        "zh": {
+          "statement": "正酉完全数构成的集合是否有限？已知五个例子，分别为 $6$、$60$、$90$、$87360$ 和 $146361946186458562560000$。这些例子仍无法确定酉完全数的总数。",
+          "title": "酉完全数是否只有有限多个？",
+          "value": "这一命题明确规定因数与对应商的互素条件，并询问整个正酉完全数集合是否有限。"
+        }
+      }
+    }
+  }
 }
