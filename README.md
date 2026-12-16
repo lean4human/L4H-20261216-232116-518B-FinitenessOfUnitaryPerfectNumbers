@@ -1,3 +1,19 @@
+# Are there only finitely many unitary perfect numbers?
+
+## Original statement
+
+Is the set of positive unitary perfect numbers finite? The five known examples are $6$, $60$, $90$, $87360$, and $146361946186458562560000$. Establishing these examples leaves the total number undetermined.
+
+## Source or original work
+
+M. V. Subbarao, Are There an Infinity of Unitary Perfect Numbers?, article title, page 389. Richard K. Guy, Unsolved Problems in Number Theory, third edition, Section B3, page 84. Erdős Problems, Problem 1052.
+
+## Definitions and assumptions
+
+For a positive integer $n$, a proper unitary divisor is an integer $d$ satisfying $1\le d<n$, $d\mid n$, and $\gcd(d,n/d)=1$. The integer $n$ is unitary perfect if $\sum_{\substack{1\le d<n\\ d\mid n\\ \gcd(d,n/d)=1}} d=n$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
